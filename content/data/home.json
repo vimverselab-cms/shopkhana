@@ -1,0 +1,821 @@
+{
+  "link1": {
+    "text": "Skip to products",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Delivery from",
+  "text2": "৳60",
+  "text3": "Same-day delivery inside Dhaka",
+  "link2": {
+    "text": "+880 1817 807594",
+    "href": "tel:+8801817807594",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "WhatsApp support",
+  "text5": "WhatsApp",
+  "link3": {
+    "text": "hello@shopkhana.com",
+    "href": "mailto:hello@shopkhana.com",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Track order",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text6": "Shopkhana",
+  "text7": "Everyday, chosen well",
+  "text8": "Search",
+  "text9": "Account",
+  "text10": "Sign in",
+  "text11": "0",
+  "text12": "0",
+  "text13": "Bag",
+  "text14": "All categories",
+  "link5": {
+    "text": "New in",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Women",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Men",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Electronics",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Home & living",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Beauty",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Deals",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text15": "Deliver to Dhaka 1213",
+  "text16": "Women",
+  "link12": {
+    "text": "Sarees & jamdani",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Kurti & three-piece",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Panjabi sets",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Hijab & scarves",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Trousers & denim",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Shop all women",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text17": "Men",
+  "link18": {
+    "text": "Panjabi",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Shirts",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "T-shirts & polos",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Chinos & trousers",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Watches",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Shop all men",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text18": "Electronics",
+  "link24": {
+    "text": "Headphones",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Smartwatches",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Speakers",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Cameras",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Laptops & desks",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Shop all electronics",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text19": "Home & living",
+  "link30": {
+    "text": "Lighting",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Furniture",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Kitchen & dining",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Plants & terrace",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Beauty & care",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Shop all home",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=80",
+    "alt": "Racks of clothing inside the Shopkhana store",
+    "title": null,
+    "width": null,
+    "height": null,
+    "loading": "lazy"
+  },
+  "text20": "Winter edit",
+  "text21": "Up to 45% off",
+  "text22": "the whole edit",
+  "text23": "Shop the sale",
+  "text24": "Shop by category",
+  "text25": "Electronics",
+  "text26": "128",
+  "text27": "Women's fashion",
+  "text28": "340",
+  "text29": "Men's fashion",
+  "text30": "215",
+  "text31": "Home & living",
+  "text32": "196",
+  "text33": "Beauty & care",
+  "text34": "87",
+  "text35": "Grocery",
+  "text36": "64",
+  "text37": "Sports & outdoor",
+  "text38": "42",
+  "text39": "Books & paper",
+  "text40": "73",
+  "link36": {
+    "text": "See all categories",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text41": "Assembly service",
+  "text42": "Furniture put together, on us",
+  "text43": "Free assembly on every chair, desk and shelf above ৳10,000.",
+  "link37": {
+    "text": "Book a slot",
+    "href": "https://wa.me/8801817807594",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link38": {
+    "text": "All",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "Electronics",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link40": {
+    "text": "Fashion",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link41": {
+    "text": "Home",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link42": {
+    "text": "Beauty",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text44": "The winter home edit",
+  "text45": "Warmth, in",
+  "text46": "every corner.",
+  "text47": "Handpicked lighting, textiles and small joys for the season. Delivered across Bangladesh in 48 hours.",
+  "link43": {
+    "text": "Shop the home edit",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link44": {
+    "text": "See flash deals",
+    "href": "#flash",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image2": {
+    "src": "https://i.pravatar.cc/64?img=32",
+    "alt": "",
+    "title": null,
+    "width": null,
+    "height": null,
+    "loading": "eager"
+  },
+  "image3": {
+    "src": "https://i.pravatar.cc/64?img=12",
+    "alt": "",
+    "title": null,
+    "width": null,
+    "height": null,
+    "loading": "eager"
+  },
+  "image4": {
+    "src": "https://i.pravatar.cc/64?img=45",
+    "alt": "",
+    "title": null,
+    "width": null,
+    "height": null,
+    "loading": "eager"
+  },
+  "text48": "4.8",
+  "text49": "from 12,480 verified shoppers",
+  "image5": {
+    "src": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1100&q=80",
+    "alt": "Warm living room with a linen sofa, floor lamp and wooden side table",
+    "title": null,
+    "width": null,
+    "height": null,
+    "loading": "eager"
+  },
+  "image6": {
+    "src": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=200&q=80",
+    "alt": "Brass table lamp",
+    "title": null,
+    "width": null,
+    "height": null,
+    "loading": "eager"
+  },
+  "text50": "Editor's pick",
+  "text51": "Brass table lamp",
+  "text52": "৳3,750",
+  "text53": "Delivery from ৳60 inside Dhaka",
+  "text54": "Cash on delivery nationwide",
+  "text55": "7-day easy returns",
+  "text56": "100% authentic products",
+  "text57": "Same-day delivery in Dhaka",
+  "text58": "Support 9am to 9pm, every day",
+  "text59": "Delivery from ৳60 inside Dhaka",
+  "text60": "Cash on delivery nationwide",
+  "text61": "7-day easy returns",
+  "text62": "100% authentic products",
+  "text63": "Same-day delivery in Dhaka",
+  "text64": "Support 9am to 9pm, every day",
+  "text65": "Flash sale",
+  "text66": "Midnight drops, up to 45% off",
+  "text67": "Small batches at prices that do not wait around. When the timer hits zero, the prices go back up.",
+  "text68": "Ends in",
+  "text69": "00",
+  "text70": "hrs",
+  "text71": "00",
+  "text72": "min",
+  "text73": "00",
+  "text74": "sec",
+  "link45": {
+    "text": "Shop the sale",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text75": "The shelf",
+  "text76": "Picked for you this week",
+  "text77": "Hand-checked by our team in Dhaka. New stock lands every Thursday morning.",
+  "text78": "Sort",
+  "text79": "Featured",
+  "text80": "Price: low to high",
+  "text81": "Price: high to low",
+  "text82": "Top rated",
+  "text83": "All products",
+  "text84": "New in",
+  "text85": "Best sellers",
+  "text86": "Deals",
+  "text87": "Under ৳1,500",
+  "text88": "Nothing matches that search",
+  "text89": "Try a shorter phrase, or browse the full shelf instead.",
+  "text90": "Show all products",
+  "text91": "Show more products",
+  "text92": "Customer reviews",
+  "text93": "1,284 people wrote back",
+  "text94": "4.8",
+  "text95": "Average across all products",
+  "text96": "5 star",
+  "text97": "81%",
+  "text98": "4 star",
+  "text99": "13%",
+  "text100": "3 star",
+  "text101": "4%",
+  "text102": "2 star",
+  "text103": "1%",
+  "text104": "1 star",
+  "text105": "1%",
+  "text106": "Write a review",
+  "text107": "Showing reviews for verified purchases only",
+  "text108": "Most recent",
+  "text109": "Fabric is heavier than I expected",
+  "text110": "Bought the Cloud Fleece Hoodie for my brother. The inside is properly brushed, not that thin polyester feel. Washed twice, no pilling yet.",
+  "text111": "Cloud Fleece Hoodie",
+  "image7": {
+    "src": "https://i.pravatar.cc/64?img=47",
+    "alt": "",
+    "title": null,
+    "width": null,
+    "height": null,
+    "loading": "eager"
+  },
+  "text112": "Nusrat Jahan",
+  "text113": "Verified buyer",
+  "text114": "3 days ago",
+  "text115": "The lamp changed my whole desk",
+  "text116": "Warm light, solid brass base, and the dimmer actually goes low enough for evening work. Packaging was double-boxed and arrived in Chattogram in two days.",
+  "text117": "Brass Table Lamp",
+  "image8": {
+    "src": "https://i.pravatar.cc/64?img=12",
+    "alt": "",
+    "title": null,
+    "width": null,
+    "height": null,
+    "loading": "eager"
+  },
+  "text118": "Rafiul Hasan",
+  "text119": "Verified buyer",
+  "text120": "1 week ago",
+  "text121": "Genuine product, sealed box",
+  "text122": "I was nervous about buying headphones online. Serial number checked on the Aurel site and it registered fine. Noise cancelling is genuinely good on the bus.",
+  "text123": "Aurel ANC Headphones",
+  "image9": {
+    "src": "https://i.pravatar.cc/64?img=45",
+    "alt": "",
+    "title": null,
+    "width": null,
+    "height": null,
+    "loading": "eager"
+  },
+  "text124": "Samira Kabir",
+  "text125": "Verified buyer",
+  "text126": "1 week ago",
+  "text127": "Great serum, slow delivery to Sylhet",
+  "text128": "The Dewdrop serum suits my skin and has no strong fragrance. Took four days to reach me instead of the promised two, but support replied on WhatsApp within minutes.",
+  "text129": "Dewdrop Hydrating Serum",
+  "image10": {
+    "src": "https://i.pravatar.cc/64?img=26",
+    "alt": "",
+    "title": null,
+    "width": null,
+    "height": null,
+    "loading": "eager"
+  },
+  "text130": "Tanvir Ahmed",
+  "text131": "Verified buyer",
+  "text132": "2 weeks ago",
+  "text133": "Load 20 more reviews",
+  "image11": {
+    "src": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80",
+    "alt": "Farhana Rahman, a customer of Shopkhana",
+    "title": null,
+    "width": null,
+    "height": null,
+    "loading": "eager"
+  },
+  "text134": "Real customers,",
+  "text135": "real orders",
+  "text136": "Customer stories",
+  "text137": "What keeps people coming back",
+  "text138": "“I stopped comparing prices on five other sites. Shopkhana tells me what is actually in stock, and it arrives when they say it will.”",
+  "text139": "Farhana Rahman",
+  "text140": "Style editor, Dhaka",
+  "text141": "24 orders",
+  "text142": "One good email, every Thursday",
+  "text143": "New arrivals, restocks and the odd discount. No spam, and you can leave any time.",
+  "text144": "Email address",
+  "text145": "Subscribe",
+  "text146": "By subscribing you agree to our privacy policy.",
+  "text147": "Shopkhana",
+  "text148": "A small Dhaka store for things worth keeping. We check every product before it leaves the shelf.",
+  "text149": "WhatsApp support",
+  "text150": "+880 1817 807594",
+  "text151": "Email us",
+  "text152": "hello@shopkhana.com",
+  "text153": "Studio & pickup",
+  "text154": "House 27, Road 11, Banani, Dhaka 1213",
+  "text155": "Shop",
+  "link46": {
+    "text": "New arrivals",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link47": {
+    "text": "Best sellers",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link48": {
+    "text": "Flash sale",
+    "href": "#flash",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link49": {
+    "text": "Clearance",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link50": {
+    "text": "Gift cards",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link51": {
+    "text": "Store locator",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text156": "Help",
+  "link52": {
+    "text": "Contact support",
+    "href": "https://wa.me/8801817807594",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link53": {
+    "text": "Delivery & tracking",
+    "href": "/terms-conditions#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link54": {
+    "text": "Returns & refunds",
+    "href": "/terms-conditions#returns",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link55": {
+    "text": "Payment options",
+    "href": "/terms-conditions#payment",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link56": {
+    "text": "Size guide",
+    "href": "/terms-conditions#product-information",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link57": {
+    "text": "Warranty claims",
+    "href": "/terms-conditions#warranty",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text157": "Company",
+  "link58": {
+    "text": "About Shopkhana",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link59": {
+    "text": "Careers",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link60": {
+    "text": "Sell with us",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link61": {
+    "text": "Press room",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link62": {
+    "text": "Sustainability",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text158": "Policies",
+  "link63": {
+    "text": "Privacy policy",
+    "href": "/privacy-policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link64": {
+    "text": "Terms of service",
+    "href": "/terms-conditions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link65": {
+    "text": "Authenticity promise",
+    "href": "/terms-conditions#product-information",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link66": {
+    "text": "Refund policy",
+    "href": "/terms-conditions#returns",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link67": {
+    "text": "Sitemap",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text159": "Get the app",
+  "text160": "Get it on",
+  "text161": "Google Play",
+  "text162": "Download on",
+  "text163": "App Store",
+  "text164": "We accept",
+  "text165": "bKash",
+  "text166": "Nagad",
+  "text167": "Rocket",
+  "text168": "VISA",
+  "text169": "Mastercard",
+  "text170": "Cash on delivery",
+  "text171": "© 2026 Shopkhana Ltd. All rights reserved.",
+  "text172": "Secure checkout",
+  "text173": "Plastic-free packing",
+  "text174": "Made in Dhaka",
+  "text175": "Your bag",
+  "text176": "(0)",
+  "text177": "Delivery: ৳60 inside Dhaka, ৳120 outside",
+  "text178": "Subtotal",
+  "text179": "৳0",
+  "text180": "Delivery and discounts calculated at checkout.",
+  "text181": "Proceed to checkout",
+  "text182": "bKash, Nagad, card or cash on delivery",
+  "text183": "Menu",
+  "link68": {
+    "text": "New in",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link69": {
+    "text": "Women",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link70": {
+    "text": "Men",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link71": {
+    "text": "Electronics",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link72": {
+    "text": "Home & living",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link73": {
+    "text": "Beauty",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link74": {
+    "text": "Deals",
+    "href": "#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link75": {
+    "text": "Customer reviews",
+    "href": "#reviews",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link76": {
+    "text": "Customer stories",
+    "href": "#stories",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link77": {
+    "text": "Track an order",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text184": "Need help?",
+  "text185": "Talk to a real person on WhatsApp, 9am to 9pm.",
+  "link78": {
+    "text": "+880 1817 807594",
+    "href": "https://wa.me/8801817807594",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Privacy policy — Shopkhana",
+  "description": "What Shopkhana collects when you browse or order, what stays in your browser, and how WhatsApp orders are handled.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": []
+}

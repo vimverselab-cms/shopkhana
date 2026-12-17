@@ -1,0 +1,23 @@
+{
+  "title": "Shopkhana — Everyday things, chosen well",
+  "description": "Shopkhana is a Dhaka-based online store for considered everyday things. Electronics, fashion, home and beauty with nationwide cash on delivery.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": []
+}

@@ -1,0 +1,1046 @@
+---
+// Migrated from product.html. Texts, links and images live in content/data/product.json.
+import data from '../../content/data/product.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/product.json"
+  theme={{
+    lang: "en",
+    htmlAttrs: {"dir":"ltr"},
+    bodyAttrs: {"class":"bg-paper font-sans text-ink","id":"top"},
+    styles: ["https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600;700&display=swap","/theme-bridge.css"],
+  }}
+>
+  <Fragment slot="head">
+    <script is:inline src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script is:inline src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <style is:inline type="text/tailwindcss">
+  @theme {
+    --color-paper: #F7F2E9;
+    --color-paper-2: #EFE7D8;
+    --color-ink: #10241A;
+    --color-ink-2: #1B3A2B;
+    --color-muted: #6E756B;
+    --color-line: #E1D9C9;
+    --color-accent: #D9631C;
+    --color-accent-soft: #F4C98C;
+    --color-gold: #E9A53B;
+    --color-sale: #A92F16;
+    --color-ok: #1F6B45;
+    --font-display: "Fraunces", ui-serif, Georgia, serif;
+    --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  }
+</style>
+    <style is:inline>
+  html { scroll-behavior: smooth; }
+  body { -webkit-font-smoothing: antialiased; }
+  ::selection { background: #F4C98C; color: #10241A; }
+  :focus-visible { outline: 2px solid #D9631C; outline-offset: 2px; }
+  .no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  #toast { transform: translate(-50%, 20px); opacity: 0; transition: transform .3s cubic-bezier(.22,1,.36,1), opacity .3s ease; pointer-events: none; }
+  #toast.show { transform: translate(-50%, 0); opacity: 1; }
+  .stars svg { fill: currentColor; }
+  [data-wish][aria-pressed="true"] { color: #A92F16; }
+  [data-wish][aria-pressed="true"] svg { fill: currentColor; }
+  .add-btn.is-added { background: #1F6B45; color: #fff; }
+  .add-btn.is-added svg { color: #fff; }
+  .add-btn:hover svg { color: #F7F2E9; }
+  #pdp-img { will-change: auto; }
+  #magnifier { will-change: transform; }
+  #magnifier-disc {
+    opacity: 0;
+    transform: scale(.82);
+    transition: opacity .16s ease, transform .22s cubic-bezier(.22,1,.36,1);
+  }
+  #magnifier.is-on #magnifier-disc { opacity: 1; transform: scale(1); }
+  #magnifier img { will-change: transform; }
+  #zoom-stage { cursor: zoom-in; }
+  #lb-img { transition: transform .18s cubic-bezier(.22,1,.36,1); will-change: transform; touch-action: none; }
+  #lb-img.is-dragging { transition: none; cursor: grabbing; }
+  #lightbox { opacity: 0; transition: opacity .2s ease; }
+  #lightbox.is-open { opacity: 1; }
+  #lightbox:focus, #lightbox:focus-visible { outline: none; }
+  .tab { border-bottom: 2px solid transparent; color: #6E756B; }
+  .tab[aria-selected="true"] { border-color: #10241A; color: #10241A; }
+  .swatch { outline-offset: 3px; }
+  .swatch[aria-pressed="true"] { outline: 2px solid #10241A; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    #pdp-img, #lb-img, #lightbox, #magnifier-disc { transition: none; }
+    *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
+  }
+</style>
+  </Fragment>
+
+
+<a {...cms.field('link1', 'link', { class: "sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-ink focus:px-4 focus:py-3 focus:text-sm focus:font-semibold focus:text-paper" })}><span data-cms-text>{cms.text('link1.text')}</span></a>
+
+
+<div class="bg-[#0C1F16] text-[#EDE7DA]">
+  <div class="mx-auto flex h-9 max-w-[1440px] items-center justify-between gap-4 px-4 text-[12px] sm:px-6">
+    <div class="flex items-center gap-2">
+      <i data-lucide="truck" class="h-3.5 w-3.5 text-gold"></i>
+      <span><span {...cms.field('text1', 'text')}>{cms.text('text1')}</span> <span {...cms.field('text2', 'text', { class: "font-semibold" })}>{cms.text('text2')}</span></span>
+      <span class="hidden text-white/25 sm:inline">|</span>
+      <span {...cms.field('text3', 'text', { class: "hidden text-white/70 sm:inline" })}>{cms.text('text3')}</span>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="https://wa.me/8801817807594" target="_blank" rel="noopener" aria-label="WhatsApp support" class="flex items-center gap-1.5 text-white/80 transition hover:text-gold">
+        <i data-lucide="message-circle" class="h-3.5 w-3.5"></i>
+        <span {...cms.field('text4', 'text', { class: "hidden sm:inline" })}>{cms.text('text4')}</span>
+        <span {...cms.field('text5', 'text', { class: "sm:hidden" })}>{cms.text('text5')}</span>
+      </a>
+      <a {...cms.field('link2', 'link', { class: "hidden items-center gap-1.5 text-white/80 transition hover:text-gold lg:flex" })}>
+        <i data-lucide="mail" class="h-3.5 w-3.5"></i> <span data-cms-text>{cms.text('link2.text')}</span> </a>
+    </div>
+  </div>
+</div>
+
+<header class="sticky top-0 z-50 border-b border-line bg-paper/95 backdrop-blur-md">
+  <div class="mx-auto max-w-[1440px] px-4 sm:px-6">
+    <div class="flex h-[72px] items-center gap-2 sm:gap-3 lg:gap-8">
+      <a href="/" class="flex shrink-0 items-center gap-2.5">
+        <span class="grid h-9 w-9 place-items-center rounded-[10px] bg-ink text-gold sm:h-10 sm:w-10">
+          <i data-lucide="shopping-bag" class="h-5 w-5"></i>
+        </span>
+        <span class="leading-none">
+          <span {...cms.field('text6', 'text', { class: "block font-display text-[21px] font-semibold tracking-[-0.02em] sm:text-[26px]" })}>{cms.text('text6')}</span>
+          <span {...cms.field('text7', 'text', { class: "mt-1 hidden text-[9.5px] uppercase tracking-[0.26em] text-muted sm:block" })}>{cms.text('text7')}</span>
+        </span>
+      </a>
+
+      <form action="/" method="get" role="search" class="hidden flex-1 md:block">
+        <div class="relative">
+          <i data-lucide="search" class="pointer-events-none absolute left-4 top-1/2 h-[18px] w-[18px] -translate-y-1/2 text-muted"></i>
+          <input name="q" type="search" autocomplete="off" placeholder="Search sarees, headphones, table lamps…" aria-label="Search products" class="h-12 w-full rounded-full border border-line bg-white pl-12 pr-28 text-[15px] text-ink placeholder:text-muted/80 focus:border-ink focus:outline-none focus:ring-2 focus:ring-accent/25" />
+          <button type="submit" {...cms.field('text8', 'text', { class: "absolute right-1.5 top-1/2 -translate-y-1/2 rounded-full bg-ink px-5 py-2.5 text-[13px] font-semibold text-paper transition hover:bg-ink-2" })}>{cms.text('text8')}</button>
+        </div>
+      </form>
+
+      <div class="ml-auto flex items-center gap-0.5 sm:gap-1.5">
+        <a href="/" class="hidden items-center gap-2 rounded-lg px-2.5 py-2 transition hover:bg-white sm:flex">
+          <i data-lucide="user" class="h-5 w-5"></i>
+          <span class="hidden leading-tight xl:block">
+            <span {...cms.field('text9', 'text', { class: "block text-[12.5px] font-medium" })}>{cms.text('text9')}</span>
+            <span {...cms.field('text10', 'text', { class: "block text-[11px] text-muted" })}>{cms.text('text10')}</span>
+          </span>
+        </a>
+        <a href="/" aria-label="Wishlist" class="relative grid h-11 w-11 place-items-center rounded-full transition hover:bg-white">
+          <i data-lucide="heart" class="h-5 w-5"></i>
+          <span data-wish-badge="" {...cms.field('text11', 'text', { class: "absolute right-1 top-1 hidden min-w-[18px] rounded-full bg-accent px-1 text-center text-[10px] font-bold leading-[18px] text-white" })}>{cms.text('text11')}</span>
+        </a>
+        <button type="button" id="cart-open" aria-label="Open bag" class="relative flex items-center gap-2 rounded-full bg-ink py-2 pl-2 pr-2 text-paper transition hover:bg-ink-2 sm:pl-3 sm:pr-4">
+          <span class="relative grid h-7 w-7 place-items-center">
+            <i data-lucide="shopping-bag" class="h-5 w-5"></i>
+            <span id="cart-badge" {...cms.field('text12', 'text', { class: "absolute -right-1 -top-1 hidden min-w-[17px] rounded-full bg-gold px-1 text-center text-[10px] font-bold leading-[17px] text-ink" })}>{cms.text('text12')}</span>
+          </span>
+          <span {...cms.field('text13', 'text', { class: "hidden text-[13px] font-semibold sm:block" })}>{cms.text('text13')}</span>
+        </button>
+      </div>
+    </div>
+
+    <form action="/" method="get" role="search" class="pb-3 md:hidden">
+      <div class="relative">
+        <i data-lucide="search" class="pointer-events-none absolute left-3.5 top-1/2 h-[17px] w-[17px] -translate-y-1/2 text-muted"></i>
+        <input name="q" type="search" autocomplete="off" placeholder="Search products…" aria-label="Search products" class="h-11 w-full rounded-full border border-line bg-white pl-10 pr-4 text-[16px] text-ink placeholder:text-muted/80 focus:border-ink focus:outline-none focus:ring-2 focus:ring-accent/25" />
+      </div>
+    </form>
+  </div>
+</header>
+
+
+<div class="border-b border-line/70 bg-paper">
+  <nav aria-label="Breadcrumb" class="mx-auto flex max-w-[1440px] items-center gap-2 overflow-x-auto px-4 py-3 text-[11.5px] text-muted no-scrollbar sm:px-6">
+    <a {...cms.field('link3', 'link', { class: "whitespace-nowrap transition hover:text-ink" })}><span data-cms-text>{cms.text('link3.text')}</span></a>
+    <i data-lucide="chevron-right" class="h-3.5 w-3.5 shrink-0 text-line"></i>
+    <a id="crumb-cat" {...cms.field('link4', 'link', { class: "whitespace-nowrap transition hover:text-ink" })}><span data-cms-text>{cms.text('link4.text')}</span></a>
+    <i data-lucide="chevron-right" class="h-3.5 w-3.5 shrink-0 text-line"></i>
+    <span id="crumb-title" {...cms.field('text14', 'text', { class: "truncate font-medium text-ink" })}>{cms.text('text14')}</span>
+  </nav>
+</div>
+
+<main class="mx-auto max-w-[1440px] px-4 py-6 sm:px-6 lg:py-10">
+
+  
+  <div id="pdp-notfound" class="hidden py-24 text-center">
+    <span class="mx-auto grid h-16 w-16 place-items-center rounded-full bg-white text-muted"><i data-lucide="package-x" class="h-7 w-7"></i></span>
+    <h1 {...cms.field('text15', 'text', { class: "mt-5 font-display text-[28px] font-semibold" })}>{cms.text('text15')}</h1>
+    <p {...cms.field('text16', 'text', { class: "mt-2 text-[13.5px] text-muted" })}>{cms.text('text16')}</p>
+    <a {...cms.field('link5', 'link', { class: "mt-6 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-[13px] font-semibold text-paper transition hover:bg-ink-2" })}> <span data-cms-text>{cms.text('link5.text')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i>
+    </a>
+  </div>
+
+  <div id="pdp-main" class="hidden">
+
+    
+    <div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_460px] lg:gap-12">
+
+      
+      <div class="grid gap-3 sm:grid-cols-[88px_minmax(0,1fr)]">
+        <div class="order-2 flex gap-3 overflow-x-auto no-scrollbar sm:order-1 sm:flex-col sm:overflow-visible">
+          <button type="button" data-thumb="0" class="gallery-thumb h-[76px] w-[76px] shrink-0 overflow-hidden rounded-lg border-2 border-ink bg-[#EDE6D8] p-0 sm:h-[88px] sm:w-[88px]">
+            <img alt="" class="h-full w-full object-cover" />
+          </button>
+          <button type="button" data-thumb="1" class="gallery-thumb h-[76px] w-[76px] shrink-0 overflow-hidden rounded-lg border-2 border-transparent bg-[#EDE6D8] p-0 sm:h-[88px] sm:w-[88px]">
+            <img alt="" class="h-full w-full object-cover" />
+          </button>
+          <button type="button" data-thumb="2" class="gallery-thumb h-[76px] w-[76px] shrink-0 overflow-hidden rounded-lg border-2 border-transparent bg-[#EDE6D8] p-0 sm:h-[88px] sm:w-[88px]">
+            <img alt="" class="h-full w-full object-cover" />
+          </button>
+        </div>
+
+        <div id="gallery-frame" class="relative order-1 overflow-hidden rounded-[14px] bg-[#EDE6D8] sm:order-2">
+          <button type="button" id="zoom-stage" aria-label="Open full screen image viewer" class="relative block w-full cursor-zoom-in focus-visible:outline-offset-[-4px]">
+            <img id="pdp-img" src="" alt="" class="aspect-[4/5] max-h-[680px] w-full select-none object-cover sm:aspect-[5/6]" />
+          </button>
+
+          <div id="magnifier" aria-hidden="true" class="pointer-events-none absolute left-0 top-0 z-[5]">
+            <div id="magnifier-disc" class="relative h-full w-full overflow-hidden rounded-full border-2 border-white/85 bg-[#EDE6D8] shadow-[0_26px_60px_-16px_rgba(7,17,12,0.65)]">
+              <img id="magnifier-img" src="" alt="" draggable="false" class="absolute left-0 top-0 max-w-none object-cover" />
+              <span class="pointer-events-none absolute inset-0 rounded-full bg-gradient-to-br from-white/30 via-transparent to-transparent opacity-50"></span>
+              <span class="pointer-events-none absolute inset-0 rounded-full ring-1 ring-inset ring-black/10"></span>
+              <span class="pointer-events-none absolute left-1/2 top-0 h-full w-px -translate-x-1/2 bg-white/20"></span>
+              <span class="pointer-events-none absolute left-0 top-1/2 h-px w-full -translate-y-1/2 bg-white/20"></span>
+            </div>
+          </div>
+
+          <span id="pdp-badge" class="absolute left-4 top-4 hidden rounded-full px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.06em]"></span>
+          <button type="button" id="pdp-wish" data-wish="p1" aria-pressed="false" aria-label="Save to wishlist" class="absolute right-4 top-4 z-10 grid h-11 w-11 place-items-center rounded-full bg-white/90 text-ink shadow-sm backdrop-blur transition hover:bg-white">
+            <i data-lucide="heart" class="h-5 w-5"></i>
+          </button>
+          <div id="zoom-hint" class="pointer-events-none absolute bottom-4 left-4 z-10 flex items-center gap-1.5 rounded-full bg-ink/80 px-3 py-1.5 text-[10.5px] font-medium text-paper backdrop-blur transition-opacity duration-200">
+            <i data-lucide="zoom-in" class="h-3.5 w-3.5"></i>
+            <span id="zoom-hint-text" {...cms.field('text17', 'text')}>{cms.text('text17')}</span>
+          </div>
+          <span id="zoom-level" {...cms.field('text18', 'text', { class: "pointer-events-none absolute bottom-4 right-4 z-10 rounded-full bg-white/90 px-2.5 py-1 text-[10.5px] font-semibold text-ink opacity-0 transition-opacity duration-200" })}>{cms.text('text18')}</span>
+        </div>
+      </div>
+
+      
+      <div class="lg:sticky lg:top-[110px] lg:self-start">
+        <p id="pdp-brand" class="text-[10.5px] font-semibold uppercase tracking-[0.18em] text-accent"></p>
+        <h1 id="pdp-title" class="mt-2 font-display text-[30px] font-semibold leading-[1.1] tracking-[-0.02em] sm:text-[38px]"></h1>
+
+        <div class="mt-3 flex flex-wrap items-center gap-3 text-[12.5px]">
+          <a href="#reviews" class="flex items-center gap-1.5">
+            <span class="stars flex gap-0.5 text-gold">
+              <i data-lucide="star" class="h-3.5 w-3.5"></i><i data-lucide="star" class="h-3.5 w-3.5"></i>
+              <i data-lucide="star" class="h-3.5 w-3.5"></i><i data-lucide="star" class="h-3.5 w-3.5"></i>
+              <i data-lucide="star" class="h-3.5 w-3.5"></i>
+            </span>
+            <span id="pdp-rating" class="font-semibold"></span>
+            <span id="pdp-reviews" class="text-muted underline decoration-line underline-offset-4"></span>
+          </a>
+          <span class="h-3 w-px bg-line"></span>
+          <span id="pdp-stock" class="font-medium text-ok"></span>
+        </div>
+
+        <div class="mt-5 flex flex-wrap items-baseline gap-3">
+          <span id="pdp-price" class="font-display text-[34px] font-semibold leading-none tracking-[-0.02em]"></span>
+          <span id="pdp-old" class="text-[15px] text-muted line-through"></span>
+          <span id="pdp-off" class="rounded-full bg-sale/10 px-2.5 py-1 text-[11.5px] font-semibold text-sale"></span>
+        </div>
+        <p class="mt-1.5 text-[11.5px] text-muted" id="pdp-save"></p>
+
+        <p id="pdp-desc" class="mt-5 max-w-[52ch] text-[13.5px] leading-relaxed text-ink/75"></p>
+
+        <div id="pdp-colors-wrap" class="mt-6 hidden">
+          <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted"><span {...cms.field('text19', 'text')}>{cms.text('text19')}</span> <span id="pdp-color-name" class="text-ink"></span></p>
+          <div id="pdp-colors" class="mt-2.5 flex items-center gap-2.5"></div>
+        </div>
+
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <div class="flex items-center rounded-full border border-line bg-white">
+            <button type="button" id="qty-dec" aria-label="Decrease quantity" class="grid h-11 w-11 place-items-center rounded-full text-muted transition hover:text-ink"><i data-lucide="minus" class="h-4 w-4"></i></button>
+            <span id="qty-value" aria-live="polite" {...cms.field('text20', 'text', { class: "w-8 text-center text-[14px] font-semibold tabular-nums" })}>{cms.text('text20')}</span>
+            <button type="button" id="qty-inc" aria-label="Increase quantity" class="grid h-11 w-11 place-items-center rounded-full text-muted transition hover:text-ink"><i data-lucide="plus" class="h-4 w-4"></i></button>
+          </div>
+          <button type="button" id="add-to-bag" class="flex h-11 flex-1 items-center justify-center gap-2 rounded-full bg-ink px-6 text-[13.5px] font-semibold text-paper transition hover:bg-ink-2">
+            <i data-lucide="shopping-bag" class="h-4 w-4"></i> <span {...cms.field('text21', 'text')}>{cms.text('text21')}</span> </button>
+          <button type="button" id="buy-now" class="flex h-11 items-center justify-center gap-2 rounded-full bg-accent px-6 text-[13.5px] font-semibold text-white transition hover:bg-[#C05617]"> <span {...cms.field('text22', 'text')}>{cms.text('text22')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i>
+          </button>
+        </div>
+
+        <div class="mt-6 space-y-3 rounded-[12px] border border-line bg-white/60 p-4 text-[12.5px]">
+          <p class="flex items-start gap-3">
+            <i data-lucide="truck" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i>
+            <span><span class="font-medium"><span {...cms.field('text23', 'text')}>{cms.text('text23')}</span> <span id="pdp-date"></span></span><br /><span {...cms.field('text24', 'text', { class: "text-muted" })}>{cms.text('text24')}</span></span>
+          </p>
+          <p class="flex items-start gap-3">
+            <i data-lucide="banknote" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i>
+            <span><span {...cms.field('text25', 'text', { class: "font-medium" })}>{cms.text('text25')}</span><br /><span {...cms.field('text26', 'text', { class: "text-muted" })}>{cms.text('text26')}</span></span>
+          </p>
+          <p class="flex items-start gap-3">
+            <i data-lucide="rotate-ccw" class="mt-0.5 h-4 w-4 shrink-0 text-accent"></i>
+            <span><span {...cms.field('text27', 'text', { class: "font-medium" })}>{cms.text('text27')}</span><br /><span {...cms.field('text28', 'text', { class: "text-muted" })}>{cms.text('text28')}</span></span>
+          </p>
+        </div>
+
+        <div class="mt-4 flex items-center justify-center gap-1.5 text-[10.5px] text-muted">
+          <i data-lucide="lock" class="h-3 w-3"></i> <span {...cms.field('text29', 'text')}>{cms.text('text29')}</span> </div>
+      </div>
+    </div>
+
+    
+    <section class="mt-14 lg:mt-20" aria-label="Product information">
+      <div class="flex gap-6 overflow-x-auto border-b border-line no-scrollbar" role="tablist">
+        <button type="button" role="tab" id="tab-btn-desc" aria-controls="tab-desc" aria-selected="true" data-tab="tab-desc" {...cms.field('text30', 'text', { class: "tab shrink-0 pb-3 text-[13px] font-semibold" })}>{cms.text('text30')}</button>
+        <button type="button" role="tab" id="tab-btn-specs" aria-controls="tab-specs" aria-selected="false" data-tab="tab-specs" {...cms.field('text31', 'text', { class: "tab shrink-0 pb-3 text-[13px] font-semibold" })}>{cms.text('text31')}</button>
+        <button type="button" role="tab" id="tab-btn-reviews" aria-controls="tab-reviews" aria-selected="false" data-tab="tab-reviews" class="tab shrink-0 pb-3 text-[13px] font-semibold"><span {...cms.field('text32', 'text')}>{cms.text('text32')}</span> <span id="tab-review-count" class="text-muted"></span></button>
+        <button type="button" role="tab" id="tab-btn-ship" aria-controls="tab-ship" aria-selected="false" data-tab="tab-ship" {...cms.field('text33', 'text', { class: "tab shrink-0 pb-3 text-[13px] font-semibold" })}>{cms.text('text33')}</button>
+      </div>
+
+      <div id="tab-desc" role="tabpanel" aria-labelledby="tab-btn-desc" class="grid gap-8 py-8 lg:grid-cols-[minmax(0,1fr)_320px]">
+        <div>
+          <p id="pdp-long-desc" class="max-w-[68ch] text-[14px] leading-[1.75] text-ink/80"></p>
+          <h3 {...cms.field('text34', 'text', { class: "mt-8 font-display text-[20px] font-semibold" })}>{cms.text('text34')}</h3>
+          <ul id="pdp-highlights" class="mt-3 space-y-2.5 text-[13.5px] text-ink/75"></ul>
+        </div>
+        <div class="rounded-[12px] border border-line bg-white/60 p-5">
+          <p {...cms.field('text35', 'text', { class: "text-[10.5px] font-semibold uppercase tracking-[0.16em] text-muted" })}>{cms.text('text35')}</p>
+          <dl id="pdp-glance" class="mt-3 space-y-2.5 text-[12.5px]"></dl>
+        </div>
+      </div>
+
+      <div id="tab-specs" role="tabpanel" aria-labelledby="tab-btn-specs" class="hidden py-8">
+        <div class="max-w-[720px] overflow-x-auto rounded-[12px] border border-line bg-white/60">
+          <table class="w-full text-left text-[13px]">
+            <tbody id="pdp-specs"></tbody>
+          </table>
+        </div>
+        <p {...cms.field('text36', 'text', { class: "mt-3 max-w-[68ch] text-[11.5px] text-muted" })}>{cms.text('text36')}</p>
+      </div>
+
+      <div id="tab-reviews" role="tabpanel" aria-labelledby="tab-btn-reviews" class="hidden py-8">
+        <div class="grid gap-8 lg:grid-cols-[240px_minmax(0,1fr)]">
+          <div>
+            <div class="flex items-end gap-3">
+              <span id="rev-score" class="font-display text-[46px] font-semibold leading-none tracking-[-0.03em]"></span>
+              <div class="pb-1">
+                <div class="stars flex gap-0.5 text-gold">
+                  <i data-lucide="star" class="h-3.5 w-3.5"></i><i data-lucide="star" class="h-3.5 w-3.5"></i>
+                  <i data-lucide="star" class="h-3.5 w-3.5"></i><i data-lucide="star" class="h-3.5 w-3.5"></i>
+                  <i data-lucide="star" class="h-3.5 w-3.5"></i>
+                </div>
+                <p id="rev-count" class="mt-1 text-[11.5px] text-muted"></p>
+              </div>
+            </div>
+            <div class="mt-4 space-y-1.5">
+              <div class="flex items-center gap-2 text-[11px] text-muted"><span {...cms.field('text37', 'text', { class: "w-6 text-ink" })}>{cms.text('text37')}</span><span class="h-1.5 flex-1 overflow-hidden rounded-full bg-line"><span class="block h-full rounded-full bg-ink" style="width:76%"></span></span><span {...cms.field('text38', 'text', { class: "w-7 text-right" })}>{cms.text('text38')}</span></div>
+              <div class="flex items-center gap-2 text-[11px] text-muted"><span {...cms.field('text39', 'text', { class: "w-6 text-ink" })}>{cms.text('text39')}</span><span class="h-1.5 flex-1 overflow-hidden rounded-full bg-line"><span class="block h-full rounded-full bg-ink/70" style="width:16%"></span></span><span {...cms.field('text40', 'text', { class: "w-7 text-right" })}>{cms.text('text40')}</span></div>
+              <div class="flex items-center gap-2 text-[11px] text-muted"><span {...cms.field('text41', 'text', { class: "w-6 text-ink" })}>{cms.text('text41')}</span><span class="h-1.5 flex-1 overflow-hidden rounded-full bg-line"><span class="block h-full rounded-full bg-ink/40" style="width:5%"></span></span><span {...cms.field('text42', 'text', { class: "w-7 text-right" })}>{cms.text('text42')}</span></div>
+              <div class="flex items-center gap-2 text-[11px] text-muted"><span {...cms.field('text43', 'text', { class: "w-6 text-ink" })}>{cms.text('text43')}</span><span class="h-1.5 flex-1 overflow-hidden rounded-full bg-line"><span class="block h-full rounded-full bg-ink/25" style="width:2%"></span></span><span {...cms.field('text44', 'text', { class: "w-7 text-right" })}>{cms.text('text44')}</span></div>
+              <div class="flex items-center gap-2 text-[11px] text-muted"><span {...cms.field('text45', 'text', { class: "w-6 text-ink" })}>{cms.text('text45')}</span><span class="h-1.5 flex-1 overflow-hidden rounded-full bg-line"><span class="block h-full rounded-full bg-ink/15" style="width:1%"></span></span><span {...cms.field('text46', 'text', { class: "w-7 text-right" })}>{cms.text('text46')}</span></div>
+            </div>
+            <button type="button" id="pdp-write-review" {...cms.field('text47', 'text', { class: "mt-5 w-full rounded-full border border-ink px-4 py-2.5 text-[12px] font-semibold transition hover:bg-ink hover:text-paper" })}>{cms.text('text47')}</button>
+          </div>
+          <div id="pdp-review-list" class="grid gap-4 sm:grid-cols-2"></div>
+        </div>
+      </div>
+
+      <div id="tab-ship" role="tabpanel" aria-labelledby="tab-btn-ship" class="hidden py-8">
+        <div class="grid gap-6 sm:grid-cols-3">
+          <div class="rounded-[12px] border border-line bg-white/60 p-5">
+            <i data-lucide="truck" class="h-5 w-5 text-accent"></i>
+            <h3 {...cms.field('text48', 'text', { class: "mt-3 text-[14px] font-semibold" })}>{cms.text('text48')}</h3>
+            <p {...cms.field('text49', 'text', { class: "mt-1.5 text-[12.5px] leading-relaxed text-ink/70" })}>{cms.text('text49')}</p>
+          </div>
+          <div class="rounded-[12px] border border-line bg-white/60 p-5">
+            <i data-lucide="rotate-ccw" class="h-5 w-5 text-accent"></i>
+            <h3 {...cms.field('text50', 'text', { class: "mt-3 text-[14px] font-semibold" })}>{cms.text('text50')}</h3>
+            <p {...cms.field('text51', 'text', { class: "mt-1.5 text-[12.5px] leading-relaxed text-ink/70" })}>{cms.text('text51')}</p>
+          </div>
+          <div class="rounded-[12px] border border-line bg-white/60 p-5">
+            <i data-lucide="shield-check" class="h-5 w-5 text-accent"></i>
+            <h3 {...cms.field('text52', 'text', { class: "mt-3 text-[14px] font-semibold" })}>{cms.text('text52')}</h3>
+            <p id="pdp-warranty" {...cms.field('text53', 'text', { class: "mt-1.5 text-[12.5px] leading-relaxed text-ink/70" })}>{cms.text('text53')}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="related" class="border-t border-line pt-10 lg:mt-6">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <p {...cms.field('text54', 'text', { class: "text-[10.5px] font-semibold uppercase tracking-[0.2em] text-accent" })}>{cms.text('text54')}</p>
+          <h2 {...cms.field('text55', 'text', { class: "mt-1.5 font-display text-[26px] font-semibold leading-tight tracking-[-0.01em] sm:text-[32px]" })}>{cms.text('text55')}</h2>
+        </div>
+        <a {...cms.field('link6', 'link', { class: "inline-flex items-center gap-1.5 text-[12.5px] font-semibold underline decoration-line underline-offset-4 hover:text-accent" })}> <span data-cms-text>{cms.text('link6.text')}</span> <i data-lucide="arrow-right" class="h-3.5 w-3.5"></i>
+        </a>
+      </div>
+      <div id="related-grid" class="mt-6 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-5"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="mt-12 bg-[#0C1F16] text-paper">
+  <div class="border-b border-white/10">
+    <div class="mx-auto flex max-w-[1440px] flex-col gap-5 px-4 py-9 sm:px-6 lg:flex-row lg:items-center lg:justify-between">
+      <div>
+        <h2 {...cms.field('text56', 'text', { class: "font-display text-[24px] font-semibold leading-tight" })}>{cms.text('text56')}</h2>
+        <p {...cms.field('text57', 'text', { class: "mt-1 text-[12.5px] text-paper/55" })}>{cms.text('text57')}</p>
+      </div>
+      <form id="newsletter-form" class="flex w-full max-w-[440px] flex-col gap-2 sm:flex-row">
+        <label for="newsletter-email" {...cms.field('text58', 'text', { class: "sr-only" })}>{cms.text('text58')}</label>
+        <input id="newsletter-email" type="email" required="" placeholder="you@example.com" class="h-12 flex-1 rounded-full border border-white/20 bg-white/[0.06] px-5 text-[14px] text-paper placeholder:text-paper/40 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/25" />
+        <button type="submit" {...cms.field('text59', 'text', { class: "h-12 shrink-0 rounded-full bg-gold px-6 text-[13px] font-semibold text-ink transition hover:bg-accent-soft" })}>{cms.text('text59')}</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="mx-auto grid max-w-[1440px] gap-8 px-4 py-10 sm:grid-cols-2 sm:px-6 lg:grid-cols-[1.4fr_repeat(3,minmax(0,1fr))]">
+    <div>
+      <a href="/" class="flex items-center gap-2.5">
+        <span class="grid h-10 w-10 place-items-center rounded-[10px] bg-gold text-ink"><i data-lucide="shopping-bag" class="h-5 w-5"></i></span>
+        <span {...cms.field('text60', 'text', { class: "font-display text-[25px] font-semibold tracking-[-0.02em]" })}>{cms.text('text60')}</span>
+      </a>
+      <p {...cms.field('text61', 'text', { class: "mt-4 max-w-[34ch] text-[12.5px] leading-relaxed text-paper/55" })}>{cms.text('text61')}</p>
+      <div class="mt-5 space-y-2.5 text-[12.5px]">
+        <a {...cms.field('link7', 'link', { class: "flex items-center gap-2.5 text-paper/75 transition hover:text-gold" })}><i data-lucide="message-circle" class="h-4 w-4"></i> <span data-cms-text>{cms.text('link7.text')}</span></a>
+        <a {...cms.field('link8', 'link', { class: "flex items-center gap-2.5 text-paper/75 transition hover:text-gold" })}><i data-lucide="mail" class="h-4 w-4"></i> <span data-cms-text>{cms.text('link8.text')}</span></a>
+        <p class="flex items-start gap-2.5 text-paper/75"><i data-lucide="map-pin" class="mt-0.5 h-4 w-4 shrink-0"></i> <span {...cms.field('text62', 'text')}>{cms.text('text62')}</span></p>
+      </div>
+    </div>
+
+    <div>
+      <h3 {...cms.field('text63', 'text', { class: "text-[11px] font-semibold uppercase tracking-[0.18em] text-paper/45" })}>{cms.text('text63')}</h3>
+      <ul class="mt-4 space-y-2.5 text-[12.5px] text-paper/70">
+        <li><a {...cms.field('link9', 'link', { class: "transition hover:text-gold" })}><span data-cms-text>{cms.text('link9.text')}</span></a></li>
+        <li><a {...cms.field('link10', 'link', { class: "transition hover:text-gold" })}><span data-cms-text>{cms.text('link10.text')}</span></a></li>
+        <li><a {...cms.field('link11', 'link', { class: "transition hover:text-gold" })}><span data-cms-text>{cms.text('link11.text')}</span></a></li>
+        <li><a {...cms.field('link12', 'link', { class: "transition hover:text-gold" })}><span data-cms-text>{cms.text('link12.text')}</span></a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 {...cms.field('text64', 'text', { class: "text-[11px] font-semibold uppercase tracking-[0.18em] text-paper/45" })}>{cms.text('text64')}</h3>
+      <ul class="mt-4 space-y-2.5 text-[12.5px] text-paper/70">
+        <li><a {...cms.field('link13', 'link', { class: "transition hover:text-gold" })}><span data-cms-text>{cms.text('link13.text')}</span></a></li>
+        <li><a {...cms.field('link14', 'link', { class: "transition hover:text-gold" })}><span data-cms-text>{cms.text('link14.text')}</span></a></li>
+        <li><a {...cms.field('link15', 'link', { class: "transition hover:text-gold" })}><span data-cms-text>{cms.text('link15.text')}</span></a></li>
+        <li><a {...cms.field('link16', 'link', { class: "transition hover:text-gold" })}><span data-cms-text>{cms.text('link16.text')}</span></a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 {...cms.field('text65', 'text', { class: "text-[11px] font-semibold uppercase tracking-[0.18em] text-paper/45" })}>{cms.text('text65')}</h3>
+      <ul class="mt-4 space-y-2.5 text-[12.5px] text-paper/70">
+        <li><a {...cms.field('link17', 'link', { class: "transition hover:text-gold" })}><span data-cms-text>{cms.text('link17.text')}</span></a></li>
+        <li><a {...cms.field('link18', 'link', { class: "transition hover:text-gold" })}><span data-cms-text>{cms.text('link18.text')}</span></a></li>
+        <li><a {...cms.field('link19', 'link', { class: "transition hover:text-gold" })}><span data-cms-text>{cms.text('link19.text')}</span></a></li>
+        <li><a {...cms.field('link20', 'link', { class: "transition hover:text-gold" })}><span data-cms-text>{cms.text('link20.text')}</span></a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="border-t border-white/10">
+    <div class="mx-auto flex max-w-[1440px] flex-col items-center justify-between gap-3 px-4 py-5 text-[11.5px] text-paper/45 sm:flex-row sm:px-6">
+      <p {...cms.field('text66', 'text')}>{cms.text('text66')}</p>
+      <div class="flex items-center gap-4">
+        <span class="flex items-center gap-1.5"><i data-lucide="shield-check" class="h-3.5 w-3.5"></i> <span {...cms.field('text67', 'text')}>{cms.text('text67')}</span></span>
+        <span class="flex items-center gap-1.5"><i data-lucide="leaf" class="h-3.5 w-3.5"></i> <span {...cms.field('text68', 'text')}>{cms.text('text68')}</span></span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div id="scrim" class="fixed inset-0 z-[70] hidden bg-ink/45 backdrop-blur-[2px]"></div>
+
+<aside id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true" class="fixed inset-y-0 right-0 z-[80] flex w-full max-w-[430px] translate-x-full flex-col bg-paper shadow-2xl transition-transform duration-300 ease-out">
+  <div class="flex items-center justify-between border-b border-line px-5 py-4">
+    <h2 id="cart-title" class="font-display text-[22px] font-semibold"><span {...cms.field('text69', 'text')}>{cms.text('text69')}</span> <span id="cart-title-count" {...cms.field('text70', 'text', { class: "text-muted" })}>{cms.text('text70')}</span></h2>
+    <button type="button" id="cart-close" aria-label="Close bag" class="grid h-10 w-10 place-items-center rounded-full transition hover:bg-white">
+      <i data-lucide="x" class="h-5 w-5"></i>
+    </button>
+  </div>
+
+  <div class="border-b border-line bg-white/50 px-5 py-3">
+    <p id="ship-msg" {...cms.field('text71', 'text', { class: "text-[11.5px] text-ink/70" })}>{cms.text('text71')}</p>
+  </div>
+
+  <div id="cart-items" class="flex-1 overflow-y-auto px-5 py-4"></div>
+
+  <div id="cart-footer" class="border-t border-line bg-white/60 px-5 py-4">
+    <div class="flex items-center justify-between text-[13px] text-ink/70">
+      <span {...cms.field('text72', 'text')}>{cms.text('text72')}</span>
+      <span id="cart-subtotal" {...cms.field('text73', 'text', { class: "text-[17px] font-semibold text-ink" })}>{cms.text('text73')}</span>
+    </div>
+    <p {...cms.field('text74', 'text', { class: "mt-1 text-[11px] text-muted" })}>{cms.text('text74')}</p>
+    <button type="button" id="checkout" class="mt-4 flex w-full items-center justify-center gap-2 rounded-full bg-ink py-3.5 text-[14px] font-semibold text-paper transition hover:bg-ink-2"> <span {...cms.field('text75', 'text')}>{cms.text('text75')}</span> <i data-lucide="arrow-right" class="h-4 w-4"></i>
+    </button>
+    <div class="mt-3 flex items-center justify-center gap-1.5 text-[10.5px] text-muted">
+      <i data-lucide="lock" class="h-3 w-3"></i> <span {...cms.field('text76', 'text')}>{cms.text('text76')}</span> </div>
+  </div>
+</aside>
+
+<div id="toast" role="status" aria-live="polite" class="fixed bottom-8 left-1/2 z-[90] flex max-w-[90vw] items-center gap-2 rounded-full bg-ink px-5 py-3 text-center text-[12.5px] font-medium text-paper shadow-xl"></div>
+
+
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Product image viewer" aria-hidden="true" tabindex="-1" class="fixed inset-0 z-[95] hidden bg-[#07110C]/95 text-paper">
+
+  <div class="absolute inset-x-0 top-0 z-20 flex items-start justify-between gap-4 border-b border-white/10 bg-[#07110C]/85 px-4 py-3 backdrop-blur-md sm:px-6">
+    <div class="min-w-0">
+      <p id="lb-title" class="truncate text-[12.5px] font-semibold"></p>
+      <p id="lb-count" class="mt-0.5 text-[10.5px] text-paper/45"></p>
+    </div>
+    <button type="button" id="lb-close" aria-label="Close image viewer" class="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-white/20 transition hover:bg-white/10">
+      <i data-lucide="x" class="h-5 w-5"></i>
+    </button>
+  </div>
+
+  <div id="lb-stage" class="flex h-full w-full items-center justify-center overflow-hidden px-2 pb-32 pt-20 sm:px-10">
+    <img id="lb-img" src="" alt="" draggable="false" class="max-h-full max-w-full cursor-zoom-in select-none object-contain" />
+  </div>
+
+  <button type="button" id="lb-prev" aria-label="Previous image" class="absolute left-2 top-1/2 z-20 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-[#07110C]/60 backdrop-blur transition hover:bg-[#07110C]/85 sm:left-5">
+    <i data-lucide="chevron-left" class="h-5 w-5"></i>
+  </button>
+  <button type="button" id="lb-next" aria-label="Next image" class="absolute right-2 top-1/2 z-20 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-[#07110C]/60 backdrop-blur transition hover:bg-[#07110C]/85 sm:right-5">
+    <i data-lucide="chevron-right" class="h-5 w-5"></i>
+  </button>
+
+  <div class="absolute inset-x-0 bottom-0 z-20 flex flex-col items-center gap-3 bg-gradient-to-t from-black/85 via-black/45 to-transparent px-4 pb-5 pt-14">
+    <div class="flex items-center gap-1 rounded-full border border-white/15 bg-white/[0.07] p-1.5 backdrop-blur">
+      <button type="button" id="lb-zoom-out" aria-label="Zoom out" class="grid h-9 w-9 place-items-center rounded-full transition hover:bg-white/10"><i data-lucide="minus" class="h-4 w-4"></i></button>
+      <span id="lb-zoom-label" {...cms.field('text77', 'text', { class: "w-12 text-center text-[11.5px] font-semibold tabular-nums" })}>{cms.text('text77')}</span>
+      <button type="button" id="lb-zoom-in" aria-label="Zoom in" class="grid h-9 w-9 place-items-center rounded-full transition hover:bg-white/10"><i data-lucide="plus" class="h-4 w-4"></i></button>
+      <span class="mx-1 h-5 w-px bg-white/15"></span>
+      <button type="button" id="lb-reset" aria-label="Reset zoom" class="grid h-9 w-9 place-items-center rounded-full transition hover:bg-white/10"><i data-lucide="rotate-ccw" class="h-4 w-4"></i></button>
+    </div>
+    <div id="lb-thumbs" class="flex items-center gap-2"></div>
+    <p {...cms.field('text78', 'text', { class: "hidden text-[10.5px] text-paper/40 sm:block" })}>{cms.text('text78')}</p>
+  </div>
+</div>
+
+<script is:inline src="/js/data.js"></script>
+<script is:inline src="/js/store.js"></script>
+<script is:inline src="/js/checkout.js"></script>
+<script is:inline>
+const $ = sel => document.querySelector(sel);
+const $$ = sel => Array.from(document.querySelectorAll(sel));
+const money = window.Shopkhana.money;
+const toast = msg => window.Shopkhana.toast(msg);
+
+const CATEGORY_LABELS = window.CATEGORY_LABELS;
+const productId = new URLSearchParams(location.search).get('id') || 'p1';
+const product = window.PRODUCTS.find(p => p.id === productId) || null;
+
+/* ---------------------------------------------------------
+   Gallery: cursor-following zoom + full screen viewer
+--------------------------------------------------------- */
+const MAGNIFY = 2.5;
+const canHoverZoom = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+let galleryImages = [];
+let activeImage = 0;
+
+const zoomStage = $('#zoom-stage');
+const zoomHint = $('#zoom-hint');
+const zoomLevel = $('#zoom-level');
+const mainImage = $('#pdp-img');
+const lens = $('#magnifier');
+const lensImg = $('#magnifier-img');
+let lensFrame = 0;
+
+zoomLevel.textContent = MAGNIFY + '×';
+
+function sizeLens() {
+  const rect = zoomStage.getBoundingClientRect();
+  if (!rect.width) return;
+  const size = Math.round(Math.min(300, Math.max(150, rect.width * 0.33)));
+  lens.style.width = size + 'px';
+  lens.style.height = size + 'px';
+  lensImg.style.width = Math.round(rect.width * MAGNIFY) + 'px';
+  lensImg.style.height = Math.round(rect.height * MAGNIFY) + 'px';
+}
+
+function moveLens(clientX, clientY) {
+  const rect = zoomStage.getBoundingClientRect();
+  const size = lens.offsetWidth;
+  if (!rect.width || !size) return;
+  const x = clientX - rect.left;
+  const y = clientY - rect.top;
+  lens.style.transform = 'translate3d(' + Math.round(x - size / 2) + 'px,' + Math.round(y - size / 2) + 'px,0)';
+  lensImg.style.transform = 'translate3d(' + Math.round(size / 2 - x * MAGNIFY) + 'px,' + Math.round(size / 2 - y * MAGNIFY) + 'px,0)';
+}
+
+function showLens(clientX, clientY) {
+  sizeLens();
+  moveLens(clientX, clientY);
+  lens.classList.add('is-on');
+  zoomLevel.classList.remove('opacity-0');
+  zoomHint.classList.add('opacity-0');
+}
+
+function hideLens() {
+  lens.classList.remove('is-on');
+  zoomLevel.classList.add('opacity-0');
+  zoomHint.classList.remove('opacity-0');
+}
+
+function setActiveImage(index) {
+  const total = galleryImages.length;
+  if (!total) return;
+  activeImage = ((index % total) + total) % total;
+
+  const src = galleryImages[activeImage];
+  mainImage.src = src;
+  mainImage.alt = product ? product.title + ', view ' + (activeImage + 1) : '';
+  lensImg.src = src;
+
+  $$('.gallery-thumb').forEach((btn, i) => {
+    const current = i === activeImage;
+    btn.classList.toggle('border-ink', current);
+    btn.classList.toggle('border-transparent', !current);
+    btn.setAttribute('aria-current', current ? 'true' : 'false');
+  });
+
+  hideLens();
+  if (lb.classList.contains('is-open')) renderLightbox();
+}
+
+if (canHoverZoom) {
+  zoomStage.addEventListener('pointerenter', e => {
+    if (e.pointerType === 'touch') return;
+    showLens(e.clientX, e.clientY);
+  });
+
+  zoomStage.addEventListener('pointermove', e => {
+    if (e.pointerType === 'touch' || !lens.classList.contains('is-on')) return;
+    const { clientX, clientY } = e;
+    if (lensFrame) return;
+    lensFrame = requestAnimationFrame(() => {
+      moveLens(clientX, clientY);
+      lensFrame = 0;
+    });
+  });
+
+  zoomStage.addEventListener('pointerleave', hideLens);
+  zoomStage.addEventListener('blur', hideLens);
+  window.addEventListener('resize', () => { if (lens.classList.contains('is-on')) sizeLens(); });
+}
+
+zoomStage.addEventListener('click', () => {
+  hideLens();
+  openLightbox(activeImage);
+});
+
+$$('.gallery-thumb').forEach((btn, i) => {
+  btn.addEventListener('click', () => setActiveImage(i));
+});
+
+/* ---------------- lightbox ---------------- */
+const lb = $('#lightbox');
+const lbImg = $('#lb-img');
+const lbStage = $('#lb-stage');
+let lbScale = 1;
+let panX = 0;
+let panY = 0;
+let drag = null;
+let lastFocus = null;
+
+function lbApply() {
+  lbImg.style.transform = 'translate(' + panX + 'px, ' + panY + 'px) scale(' + lbScale + ')';
+  $('#lb-zoom-label').textContent = Math.round(lbScale * 100) + '%';
+  lbImg.style.cursor = lbScale > 1 ? 'grab' : 'zoom-in';
+}
+
+function clampPan() {
+  const rect = lbStage.getBoundingClientRect();
+  const maxX = Math.max(0, ((lbScale - 1) * rect.width) / 2);
+  const maxY = Math.max(0, ((lbScale - 1) * rect.height) / 2);
+  panX = Math.max(-maxX, Math.min(maxX, panX));
+  panY = Math.max(-maxY, Math.min(maxY, panY));
+}
+
+function lbZoom(next, clientX, clientY) {
+  const previous = lbScale;
+  lbScale = Math.max(1, Math.min(4, next));
+  if (lbScale === 1) {
+    panX = 0;
+    panY = 0;
+  } else if (clientX !== undefined && previous > 0) {
+    const rect = lbStage.getBoundingClientRect();
+    const dx = clientX - (rect.left + rect.width / 2);
+    const dy = clientY - (rect.top + rect.height / 2);
+    const ratio = lbScale / previous;
+    panX = panX * ratio - dx * (ratio - 1);
+    panY = panY * ratio - dy * (ratio - 1);
+  }
+  clampPan();
+  lbApply();
+}
+
+function renderLightbox() {
+  if (!galleryImages.length) return;
+  lbImg.src = galleryImages[activeImage];
+  lbImg.alt = product ? product.title + ', view ' + (activeImage + 1) : '';
+  $('#lb-title').textContent = product ? product.title : '';
+  $('#lb-count').textContent = 'View ' + (activeImage + 1) + ' of ' + galleryImages.length;
+  $('#lb-thumbs').innerHTML = galleryImages.map((src, i) => `
+    <button type="button" data-lb-thumb="${i}" aria-label="View image ${i + 1}" aria-current="${i === activeImage}"
+      class="h-12 w-12 overflow-hidden rounded-md border-2 transition ${i === activeImage ? 'border-gold' : 'border-white/15 hover:border-white/40'}">
+      <img src="${src}" alt="" class="h-full w-full object-cover">
+    </button>`).join('');
+  lbScale = 1;
+  panX = 0;
+  panY = 0;
+  lbApply();
+  lucide.createIcons();
+}
+
+function openLightbox(index) {
+  lastFocus = document.activeElement;
+  setActiveImage(index);
+  renderLightbox();
+  lb.classList.remove('hidden');
+  lb.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+  requestAnimationFrame(() => {
+    lb.classList.add('is-open');
+    lb.focus({ preventScroll: true });
+  });
+}
+
+function closeLightbox() {
+  lb.classList.remove('is-open');
+  lb.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  setTimeout(() => lb.classList.add('hidden'), 220);
+  if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus({ preventScroll: true });
+}
+
+$('#lb-close').addEventListener('click', closeLightbox);
+$('#lb-prev').addEventListener('click', () => setActiveImage(activeImage - 1));
+$('#lb-next').addEventListener('click', () => setActiveImage(activeImage + 1));
+$('#lb-zoom-in').addEventListener('click', () => lbZoom(lbScale + 0.5));
+$('#lb-zoom-out').addEventListener('click', () => lbZoom(lbScale - 0.5));
+$('#lb-reset').addEventListener('click', () => lbZoom(1));
+
+$('#lb-thumbs').addEventListener('click', e => {
+  const btn = e.target.closest('[data-lb-thumb]');
+  if (btn) setActiveImage(Number(btn.dataset.lbThumb));
+});
+
+lb.addEventListener('click', e => {
+  if (e.target === lb || e.target === lbStage) closeLightbox();
+});
+
+lbStage.addEventListener('wheel', e => {
+  e.preventDefault();
+  lbZoom(lbScale + (e.deltaY < 0 ? 0.25 : -0.25), e.clientX, e.clientY);
+}, { passive: false });
+
+lbImg.addEventListener('dblclick', e => {
+  lbZoom(lbScale > 1 ? 1 : 2.5, e.clientX, e.clientY);
+});
+
+lbImg.addEventListener('pointerdown', e => {
+  if (lbScale <= 1) return;
+  drag = { x: e.clientX, y: e.clientY, panX: panX, panY: panY, id: e.pointerId };
+  lbImg.setPointerCapture(e.pointerId);
+  lbImg.classList.add('is-dragging');
+});
+
+lbImg.addEventListener('pointermove', e => {
+  if (!drag) return;
+  panX = drag.panX + (e.clientX - drag.x);
+  panY = drag.panY + (e.clientY - drag.y);
+  clampPan();
+  lbApply();
+});
+
+function endDrag(e) {
+  if (!drag) return;
+  try { lbImg.releasePointerCapture(e.pointerId); } catch (err) {}
+  drag = null;
+  lbImg.classList.remove('is-dragging');
+}
+lbImg.addEventListener('pointerup', endDrag);
+lbImg.addEventListener('pointercancel', endDrag);
+
+document.addEventListener('keydown', e => {
+  if (lb.classList.contains('hidden')) return;
+  if (e.key === 'Escape') { e.preventDefault(); closeLightbox(); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); setActiveImage(activeImage + 1); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); setActiveImage(activeImage - 1); }
+  if (e.key === '+' || e.key === '=') lbZoom(lbScale + 0.5);
+  if (e.key === '-') lbZoom(lbScale - 0.5);
+  if (e.key === '0') lbZoom(1);
+});
+
+/* ---------- cart drawer ---------- */
+const cartDrawer = $('#cart-drawer');
+const scrim = $('#scrim');
+
+let cartHideTimer;
+
+function openCart() {
+  clearTimeout(cartHideTimer);
+  cartDrawer.classList.remove('hidden');
+  scrim.classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+  requestAnimationFrame(() => {
+    cartDrawer.classList.remove('translate-x-full');
+    cartDrawer.setAttribute('aria-hidden', 'false');
+  });
+}
+function closeCart() {
+  cartDrawer.classList.add('translate-x-full');
+  cartDrawer.setAttribute('aria-hidden', 'true');
+  scrim.classList.add('hidden');
+  document.body.style.overflow = '';
+  clearTimeout(cartHideTimer);
+  cartHideTimer = setTimeout(() => {
+    if (cartDrawer.getAttribute('aria-hidden') === 'true') cartDrawer.classList.add('hidden');
+  }, 300);
+}
+$('#cart-open').addEventListener('click', openCart);
+$('#cart-close').addEventListener('click', closeCart);
+scrim.addEventListener('click', closeCart);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeCart(); });
+
+/* ---------- render ---------- */
+function badgeClass(b) {
+  if (!b) return '';
+  if (b.startsWith('-')) return 'bg-sale text-white';
+  if (b === 'New') return 'bg-gold text-ink';
+  if (b === 'Bestseller') return 'bg-ink text-paper';
+  return 'bg-white/95 text-ink border border-line';
+}
+
+function deliveryDate(days) {
+  const d = new Date();
+  d.setDate(d.getDate() + days);
+  return d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
+}
+
+function renderProduct() {
+  $('#pdp-main').classList.remove('hidden');
+  $('#pdp-notfound').classList.add('hidden');
+
+  document.title = product.title + ' — Shopkhana';
+  $('#crumb-cat').textContent = CATEGORY_LABELS[product.cat] || 'Shop';
+  $('#crumb-title').textContent = product.title;
+
+  galleryImages = [
+    product.img,
+    product.img + '&crop=entropy',
+    product.img + '&crop=edges'
+  ];
+  $$('.gallery-thumb').forEach((btn, i) => {
+    const thumbImg = btn.querySelector('img');
+    thumbImg.src = galleryImages[i];
+    thumbImg.alt = '';
+  });
+  $('#zoom-hint-text').textContent = canHoverZoom ? 'Hover to magnify' : 'Tap to expand';
+  setActiveImage(0);
+
+  const badge = $('#pdp-badge');
+  if (product.badge) {
+    badge.textContent = product.badge;
+    badge.className = 'absolute left-4 top-4 rounded-full px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.06em] ' + badgeClass(product.badge);
+  }
+
+  const wish = $('#pdp-wish');
+  wish.setAttribute('data-wish', product.id);
+  wish.setAttribute('aria-label', 'Save ' + product.title + ' to wishlist');
+
+  $('#pdp-brand').textContent = product.brand;
+  $('#pdp-title').textContent = product.title;
+  $('#pdp-rating').textContent = product.rating;
+  $('#pdp-reviews').textContent = product.reviews + ' reviews';
+  $('#pdp-price').textContent = money(product.price);
+  $('#pdp-old').textContent = product.old ? money(product.old) : '';
+  $('#pdp-off').textContent = product.old ? 'Save ' + Math.round((1 - product.price / product.old) * 100) + '%' : '';
+  $('#pdp-off').classList.toggle('hidden', !product.old);
+  $('#pdp-save').textContent = product.old ? 'You save ' + money(product.old - product.price) + ' on this order' : 'Price includes VAT';
+  $('#pdp-desc').textContent = product.desc;
+  $('#pdp-long-desc').textContent = product.desc + ' ' + 'Every order is checked against the box before dispatch, and the invoice is emailed the moment it leaves our studio in Banani.';
+
+  const stock = $('#pdp-stock');
+  if (product.stock <= 5) {
+    stock.textContent = 'Only ' + product.stock + ' left';
+    stock.className = 'font-medium text-sale';
+  } else if (product.stock <= 15) {
+    stock.textContent = 'Low stock';
+    stock.className = 'font-medium text-accent';
+  } else {
+    stock.textContent = 'In stock';
+    stock.className = 'font-medium text-ok';
+  }
+
+  $('#pdp-date').textContent = deliveryDate(product.days || 2);
+
+  if (product.colors && product.colors.length) {
+    $('#pdp-colors-wrap').classList.remove('hidden');
+    $('#pdp-color-name').textContent = product.colors[0].name;
+    $('#pdp-colors').innerHTML = product.colors.map((c, i) => `
+      <button type="button" class="swatch grid h-9 w-9 place-items-center rounded-full border border-line" data-color="${i}"
+        aria-pressed="${i === 0}" aria-label="${c.name}" title="${c.name}">
+        <span class="block h-6 w-6 rounded-full" style="background:${c.hex}"></span>
+      </button>`).join('');
+    $('#pdp-colors').addEventListener('click', e => {
+      const btn = e.target.closest('[data-color]');
+      if (!btn) return;
+      const c = product.colors[Number(btn.dataset.color)];
+      $('#pdp-color-name').textContent = c.name;
+      $$('#pdp-colors [data-color]').forEach(b => b.setAttribute('aria-pressed', 'false'));
+      btn.setAttribute('aria-pressed', 'true');
+    });
+  }
+
+  $('#pdp-highlights').innerHTML = product.highlights.map(h => `
+    <li class="flex items-start gap-2.5">
+      <i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-ok"></i> <span>${h}</span>
+    </li>`).join('');
+
+  const glance = [
+    ['Brand', product.brand],
+    ['Category', CATEGORY_LABELS[product.cat] || 'Shop'],
+    ['In stock', product.stock + ' units'],
+    ['Delivery', 'From ' + deliveryDate(product.days || 2)],
+    ['Returns', '7 days, free pickup']
+  ];
+  $('#pdp-glance').innerHTML = glance.map(([k, v]) => `
+    <div class="flex items-start justify-between gap-4 border-b border-line/60 pb-2.5 last:border-0 last:pb-0">
+      <dt class="text-muted">${k}</dt>
+      <dd class="text-right font-medium">${v}</dd>
+    </div>`).join('');
+
+  $('#pdp-specs').innerHTML = Object.entries(product.specs).map(([k, v], i) => `
+    <tr class="${i % 2 ? 'bg-white/40' : ''}">
+      <th scope="row" class="w-[46%] px-5 py-3 text-left font-medium text-muted">${k}</th>
+      <td class="px-5 py-3">${v}</td>
+    </tr>`).join('');
+
+  $('#pdp-warranty').textContent = product.cat === 'electron'
+    ? 'Two years against manufacturing defects. Bring it to the Banani studio or message us for a pickup.'
+    : 'Seven-day replacement for manufacturing defects. Normal wear is not covered.';
+
+  $('#tab-review-count').textContent = '(' + product.reviews + ')';
+  $('#rev-score').textContent = product.rating;
+  $('#rev-count').textContent = 'Based on ' + product.reviews + ' verified reviews';
+
+  const reviews = [
+    { title: 'Exactly what was described', body: 'Arrived in two days, packed properly, and the finish is better than the photos suggest. Would order from here again.', name: 'Nusrat Jahan', city: 'Dhaka', img: 'https://i.pravatar.cc/64?img=47', when: '3 days ago', stars: 5 },
+    { title: 'Good value for the price', body: 'Took a week to reach Chattogram but support answered on WhatsApp within minutes. The product itself has no complaints so far.', name: 'Rafiul Hasan', city: 'Chattogram', img: 'https://i.pravatar.cc/64?img=12', when: '1 week ago', stars: 5 },
+    { title: 'Solid, with one small note', body: 'Quality is there. The packaging was a little tight, though nothing was damaged. Would still buy again.', name: 'Samira Kabir', city: 'Sylhet', img: 'https://i.pravatar.cc/64?img=45', when: '2 weeks ago', stars: 4 }
+  ];
+  $('#pdp-review-list').innerHTML = reviews.map(r => `
+    <article class="rounded-[12px] border border-line bg-white p-5">
+      <div class="stars flex gap-0.5 text-gold">
+        ${Array.from({ length: 5 }, (_, i) => `<i data-lucide="star" class="h-3.5 w-3.5 ${i < r.stars ? '' : 'text-line'}"></i>`).join('')}
+      </div>
+      <h3 class="mt-3 text-[14px] font-semibold">${r.title}</h3>
+      <p class="mt-1.5 text-[12.5px] leading-relaxed text-ink/70">${r.body}</p>
+      <div class="mt-4 flex items-center justify-between border-t border-line pt-3">
+        <div class="flex items-center gap-2">
+          <img src="${r.img}" alt="" class="h-7 w-7 rounded-full object-cover">
+          <div class="leading-tight">
+            <p class="text-[12px] font-medium">${r.name}</p>
+            <p class="flex items-center gap-1 text-[10.5px] text-ok"><i data-lucide="badge-check" class="h-3 w-3"></i> Verified buyer, ${r.city}</p>
+          </div>
+        </div>
+        <span class="text-[10.5px] text-muted">${r.when}</span>
+      </div>
+    </article>`).join('');
+
+  const related = window.PRODUCTS
+    .filter(p => p.id !== product.id && p.cat === product.cat)
+    .concat(window.PRODUCTS.filter(p => p.id !== product.id && p.cat !== product.cat))
+    .slice(0, 5);
+
+  $('#related-grid').innerHTML = related.map(p => `
+    <article class="group relative flex flex-col">
+      <div class="relative overflow-hidden rounded-[10px] bg-[#EDE6D8]">
+        <a href="/product?id=${p.id}" class="block aspect-[4/5]" aria-label="View ${p.title}">
+          <img src="${p.img}" alt="${p.title}" loading="lazy" class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.05]">
+        </a>
+        <button type="button" data-wish="${p.id}" aria-pressed="false" aria-label="Save ${p.title} to wishlist"
+          class="absolute right-2.5 top-2.5 grid h-9 w-9 place-items-center rounded-full bg-white/85 text-ink shadow-sm transition hover:bg-white active:scale-95">
+          <i data-lucide="heart" class="h-4 w-4"></i>
+        </button>
+        <button type="button" data-add="${p.id}" aria-label="Add ${p.title} to bag"
+          class="add-btn absolute bottom-2.5 right-2.5 inline-flex h-9 items-center justify-center gap-1.5 rounded-full bg-ink/90 px-3.5 text-[11.5px] font-semibold text-paper shadow-[0_10px_24px_-10px_rgba(7,17,12,0.7)] backdrop-blur-sm transition hover:bg-accent active:scale-[0.98]">
+          <i data-lucide="shopping-bag" class="h-3.5 w-3.5 text-gold"></i> Add to bag
+        </button>
+      </div>
+      <div class="pt-3">
+        <p class="text-[10px] font-semibold uppercase tracking-[0.16em] text-muted">${p.brand}</p>
+        <h3 class="mt-1 text-[14px] font-medium leading-snug">
+          <a href="/product?id=${p.id}" class="line-clamp-2 underline-offset-4 hover:underline">${p.title}</a>
+        </h3>
+        <div class="mt-1.5 flex items-center gap-1 text-[11.5px] text-muted">
+          <i data-lucide="star" class="h-3.5 w-3.5 fill-current text-gold"></i>
+          <span class="font-semibold text-ink">${p.rating}</span><span>(${p.reviews})</span>
+        </div>
+        <div class="mt-1.5 flex flex-wrap items-baseline gap-2">
+          <span class="text-[15px] font-semibold">${money(p.price)}</span>
+          ${p.old ? `<span class="text-[12px] text-muted line-through">${money(p.old)}</span>` : ''}
+        </div>
+      </div>
+    </article>`).join('');
+
+  window.Shopkhana.syncWish();
+  lucide.createIcons();
+}
+
+/* ---------- quantity + buy ---------- */
+let qty = 1;
+function setQty(next) {
+  qty = Math.max(1, Math.min(product ? product.stock : 1, next));
+  $('#qty-value').textContent = qty;
+}
+$('#qty-dec').addEventListener('click', () => setQty(qty - 1));
+$('#qty-inc').addEventListener('click', () => setQty(qty + 1));
+$('#add-to-bag').addEventListener('click', () => {
+  window.Shopkhana.add(product.id, qty);
+  openCart();
+});
+$('#buy-now').addEventListener('click', () => {
+  window.Shopkhana.add(product.id, qty);
+  openCart();
+});
+$('#pdp-write-review').addEventListener('click', () => toast('Reviews open after a delivered order'));
+$('#newsletter-form').addEventListener('submit', e => {
+  e.preventDefault();
+  toast('You are on the list. First email lands Thursday');
+  e.target.reset();
+});
+
+/* ---------- tabs ---------- */
+$$('[data-tab]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    $$('[data-tab]').forEach(b => b.setAttribute('aria-selected', 'false'));
+    btn.setAttribute('aria-selected', 'true');
+    ['tab-desc', 'tab-specs', 'tab-reviews', 'tab-ship'].forEach(id => {
+      document.getElementById(id).classList.toggle('hidden', id !== btn.dataset.tab);
+    });
+    lucide.createIcons();
+  });
+});
+
+/* ---------- boot ---------- */
+if (product) {
+  renderProduct();
+  setQty(1);
+  window.Shopkhana.renderCartUI();
+} else {
+  $('#pdp-notfound').classList.remove('hidden');
+  $('#pdp-main').classList.add('hidden');
+  document.title = 'Product not found — Shopkhana';
+  lucide.createIcons();
+}
+</script>
+
+
+
+</BaseLayout>

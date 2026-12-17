@@ -1,0 +1,318 @@
+{
+  "link1": {
+    "text": "Skip to terms",
+    "href": "#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Delivery from",
+  "text2": "৳60",
+  "text3": "Cash on delivery nationwide",
+  "text4": "WhatsApp support",
+  "text5": "WhatsApp",
+  "text6": "Shopkhana",
+  "text7": "Everyday, chosen well",
+  "link2": {
+    "text": "Shop",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Privacy",
+    "href": "/privacy-policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Terms",
+    "href": "/terms-conditions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Back to shop",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text8": "Terms and conditions",
+  "text9": "On this page",
+  "link7": {
+    "text": "Orders and confirmation",
+    "href": "#orders",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Prices",
+    "href": "#prices",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Delivery",
+    "href": "#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Payment",
+    "href": "#payment",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Returns and refunds",
+    "href": "#returns",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Warranty",
+    "href": "#warranty",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Product information",
+    "href": "#product-information",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Cancellation",
+    "href": "#cancellation",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Intellectual property",
+    "href": "#intellectual-property",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Liability",
+    "href": "#liability",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Governing law",
+    "href": "#law",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Contact us",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text10": "Legal",
+  "text11": "Terms and conditions",
+  "text12": "Last updated 13 November 2026",
+  "text13": "These terms apply when you order from Shopkhana. They are written to be readable. If something is unclear, message us before you order and we will explain it.",
+  "text14": "Delivery",
+  "text15": "৳60 inside Dhaka, ৳120 outside",
+  "text16": "Returns",
+  "text17": "7 days, unused, free pickup",
+  "text18": "Payment",
+  "text19": "Cash on delivery, bKash, Nagad",
+  "text20": "On this page",
+  "link19": {
+    "text": "Orders and confirmation",
+    "href": "#orders",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Prices",
+    "href": "#prices",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Delivery",
+    "href": "#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Payment",
+    "href": "#payment",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Returns and refunds",
+    "href": "#returns",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Warranty",
+    "href": "#warranty",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Product information",
+    "href": "#product-information",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Cancellation",
+    "href": "#cancellation",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Liability",
+    "href": "#liability",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Contact us",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text21": "Orders and confirmation",
+  "text22": "Sending the checkout form does not complete a contract on its own. It sends your order details to us on WhatsApp. We check stock, then reply to confirm the order, the delivery charge and the expected date.",
+  "text23": "We may decline an order if:",
+  "text24": "the item is out of stock, or the stock count was wrong;",
+  "text25": "the delivery address or phone number is incomplete;",
+  "text26": "a price was listed by mistake;",
+  "text27": "we cannot reach you on the number you gave us.",
+  "text28": "If we decline, we will tell you why and suggest an alternative where we can.",
+  "text29": "Prices",
+  "text30": "All prices are in Bangladeshi taka and include applicable VAT. Delivery is calculated at checkout: ৳60 inside Dhaka and ৳120 outside Dhaka. Prices can change, but once we confirm an order on WhatsApp, the price in that conversation is the price that applies.",
+  "text31": "Delivery",
+  "text32": "Inside Dhaka: next day for orders confirmed before 2pm. Same-day delivery is not guaranteed.",
+  "text33": "Outside Dhaka: 2 to 4 working days, depending on the courier network.",
+  "text34": "Friday is a shorter working day for most couriers, so Friday orders may move on Saturday.",
+  "text35": "Weather, strikes, road closures and courier delays can add time. We will tell you if we know.",
+  "text36": "Please check the parcel in front of the rider. If the box is damaged, note it before paying.",
+  "text37": "Payment",
+  "text38": "You can pay cash on delivery, or by bKash or Nagad. For bKash or Nagad we share the account details in the WhatsApp conversation, and dispatch after the payment is confirmed.",
+  "text39": "Never send money to a number that we have not confirmed in writing.",
+  "text40": "We will never ask for your PIN, OTP or full card number.",
+  "text41": "Returns and refunds",
+  "text42": "You have 7 days from delivery to return an item. It should be unused, in the original packaging, with tags attached. We arrange the pickup, so you do not have to send it yourself.",
+  "text43": "Returns are not accepted for:",
+  "text44": "opened beauty, skincare or food items;",
+  "text45": "underwear, swimwear and other hygiene-sensitive items;",
+  "text46": "customised or personalised products;",
+  "text47": "items damaged by use, water or accident.",
+  "text48": "Once we inspect the item, we refund within 3 working days by bKash, Nagad or bank transfer, or offer store credit if you prefer. Delivery charges are not refunded unless the item was wrong or damaged.",
+  "text49": "Warranty",
+  "text50": "Electronics carry a two-year warranty against manufacturing defects unless the product page says otherwise. Other items have a 7-day replacement window for defects. Accidental damage, water damage and normal wear are not covered. Keep the invoice, or ask us to resend it from your order history.",
+  "text51": "Product information",
+  "text52": "We photograph products ourselves and describe them as accurately as we can. Screens show colour differently, and handmade items vary slightly from piece to piece. Measurements on the page are approximate. If a detail matters to you, message us before ordering and we will check the actual item.",
+  "text53": "Cancellation",
+  "text54": "You can cancel any time before dispatch by messaging us on WhatsApp. After the parcel is with the courier, you can refuse it at the door or use the returns process once it arrives.",
+  "text55": "Intellectual property",
+  "text56": "The Shopkhana name, photography, product descriptions and page design belong to us or our suppliers. Please do not copy them for commercial use without asking.",
+  "text57": "Liability",
+  "text58": "We are responsible for losses you suffer that are a foreseeable result of us breaking these terms or failing to use reasonable care. We are not responsible for indirect losses, such as lost business or lost opportunity. Nothing in these terms limits rights you have under Bangladeshi consumer law.",
+  "text59": "Governing law",
+  "text60": "These terms are governed by the laws of Bangladesh. If a dispute cannot be settled between us, the courts of Dhaka have jurisdiction.",
+  "text61": "Changes to these terms",
+  "text62": "We may update these terms as the shop changes. The date at the top of this page shows the current version. The terms that applied when you ordered are the ones that cover that order.",
+  "text63": "Contact us",
+  "text64": "Questions about an order, a return or these terms?",
+  "link29": {
+    "text": "WhatsApp +880 1817 807594",
+    "href": "https://wa.me/8801817807594",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link30": {
+    "text": "hello@shopkhana.com",
+    "href": "mailto:hello@shopkhana.com",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text65": "House 27, Road 11, Banani, Dhaka 1213",
+  "text66": "See also our",
+  "link31": {
+    "text": "privacy policy",
+    "href": "/privacy-policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text67": "Shopkhana",
+  "link32": {
+    "text": "Shop",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Privacy policy",
+    "href": "/privacy-policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Terms and conditions",
+    "href": "/terms-conditions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/8801817807594",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text68": "© 2026 Shopkhana Ltd. All rights reserved.",
+  "text69": "Secure checkout",
+  "text70": "Plastic-free packing",
+  "text71": "Made in Dhaka"
+}
